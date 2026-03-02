@@ -1,0 +1,58 @@
+.bg-grid {
+  background-image: linear-gradient(rgba(255, 255, 255, 0.06) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255, 255, 255, 0.06) 1px, transparent 1px);
+  background-size: 36px 36px;
+}
+
+.card,
+.pricing {
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  background: linear-gradient(145deg, rgba(255, 255, 255, 0.07), rgba(255, 255, 255, 0.02));
+  border-radius: 1.25rem;
+  padding: 1.5rem;
+  backdrop-filter: blur(4px);
+}
+
+.card h3,
+.pricing h3,
+h4 {
+  font-weight: 700;
+  font-size: 1.1rem;
+  margin-bottom: 0.6rem;
+}
+
+.card p,
+.pricing p {
+  color: rgba(255, 255, 255, 0.72);
+}
+
+.step {
+  font-family: 'Syne', sans-serif;
+  font-size: 0.8rem;
+  letter-spacing: 0.15em;
+  color: #22d3ee;
+  margin-bottom: 0.6rem;
+}
+
+.price {
+  margin: 0.5rem 0;
+  color: #fff !important;
+  font-size: 1.9rem;
+  font-weight: 800;
+}
+
+.featured {
+  position: relative;
+  box-shadow: 0 0 0 1px rgba(34, 211, 238, 0.5), 0 20px 70px rgba(139, 92, 246, 0.25);
+}
+
+.badge {
+  position: absolute;
+  right: 1rem;
+  top: 1rem;
+  border-radius: 999px;
+  padding: 0.2rem 0.65rem;
+  font-size: 0.75rem;
+  background: rgba(34, 211, 238, 0.2);
+  color: #67e8f9 !important;
+}
