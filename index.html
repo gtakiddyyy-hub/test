@@ -1,0 +1,150 @@
+<!doctype html>
+<html lang="de" class="scroll-smooth">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Atelier Noir — High-End Webdesign</title>
+    <meta
+      name="description"
+      content="High-End Webdesign für Premium-Marken: schnelle, elegante und conversionstarke Webseiten mit modernster UX."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Syne:wght@600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            fontFamily: {
+              sans: ['Inter', 'sans-serif'],
+              display: ['Syne', 'sans-serif'],
+            },
+            colors: {
+              ink: '#07090F',
+              panel: '#0E1322',
+              neon: '#8B5CF6',
+              cyan: '#22D3EE',
+            },
+            boxShadow: {
+              glow: '0 0 0 1px rgba(139,92,246,.35), 0 10px 60px rgba(34,211,238,.16)',
+            },
+          },
+        },
+      };
+    </script>
+    <script defer src="https://unpkg.com/alpinejs@3.x.x/dist/cdn.min.js"></script>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body class="bg-ink text-white antialiased selection:bg-cyan/30">
+    <div class="pointer-events-none fixed inset-0 -z-10 bg-grid opacity-30"></div>
+    <div class="pointer-events-none fixed inset-0 -z-10 bg-[radial-gradient(circle_at_15%_10%,rgba(139,92,246,.35),transparent_30%),radial-gradient(circle_at_85%_20%,rgba(34,211,238,.25),transparent_28%),radial-gradient(circle_at_50%_90%,rgba(251,191,36,.18),transparent_32%)]"></div>
+
+    <header class="sticky top-0 z-50 backdrop-blur-xl bg-ink/70 border-b border-white/10">
+      <nav class="mx-auto max-w-7xl px-6 py-4 flex items-center justify-between" x-data="{ open:false }">
+        <a href="#" class="font-display text-xl tracking-wide">ATELIER NOIR</a>
+        <button class="md:hidden text-sm px-3 py-1.5 rounded-full border border-white/20" @click="open=!open">Menü</button>
+        <ul class="hidden md:flex items-center gap-8 text-sm text-white/80">
+          <li><a href="#leistungen" class="hover:text-white transition">Leistungen</a></li>
+          <li><a href="#prozess" class="hover:text-white transition">Prozess</a></li>
+          <li><a href="#preise" class="hover:text-white transition">Pakete</a></li>
+        </ul>
+        <a href="#kontakt" class="hidden md:inline-flex px-4 py-2 rounded-full bg-white text-ink font-semibold hover:opacity-90 transition">Projekt starten</a>
+
+        <div x-show="open" x-transition class="absolute top-full left-0 right-0 bg-panel border-b border-white/10 md:hidden">
+          <div class="px-6 py-4 space-y-3 text-sm">
+            <a class="block" href="#leistungen">Leistungen</a>
+            <a class="block" href="#prozess">Prozess</a>
+            <a class="block" href="#preise">Pakete</a>
+            <a class="inline-flex mt-2 px-4 py-2 rounded-full bg-white text-ink font-semibold" href="#kontakt">Projekt starten</a>
+          </div>
+        </div>
+      </nav>
+    </header>
+
+    <main>
+      <section class="mx-auto max-w-7xl px-6 pt-20 pb-20 lg:pt-28">
+        <div class="grid lg:grid-cols-12 gap-10 items-center">
+          <div class="lg:col-span-7 space-y-8 reveal">
+            <p class="inline-flex items-center gap-2 text-xs tracking-[0.2em] uppercase text-cyan">
+              <span class="h-2 w-2 rounded-full bg-cyan animate-pulse"></span> Premium Web Experience
+            </p>
+            <h1 class="font-display text-5xl md:text-7xl leading-[0.98]">Webseiten, die aussehen wie <span class="text-transparent bg-clip-text bg-gradient-to-r from-cyan to-fuchsia-400">Markenfilme</span>.</h1>
+            <p class="max-w-2xl text-lg text-white/70">Ich konzipiere und baue High-End Webseiten mit Fokus auf Ästhetik, Storytelling und Conversion. Extrem schnell. Extrem sauber. Extrem modern.</p>
+            <div class="flex flex-wrap gap-4">
+              <a href="#kontakt" class="px-6 py-3 rounded-full bg-gradient-to-r from-neon to-cyan text-ink font-bold shadow-glow hover:scale-[1.02] transition">Kostenlosen Brand-Call buchen</a>
+              <a href="#leistungen" class="px-6 py-3 rounded-full border border-white/20 hover:border-white/50 transition">Showcase ansehen</a>
+            </div>
+            <div class="flex items-center gap-8 text-sm text-white/60">
+              <div><span class="text-2xl text-white font-bold">+42</span><br />Projekte</div>
+              <div><span class="text-2xl text-white font-bold">4.9/5</span><br />Kundenzufriedenheit</div>
+              <div><span class="text-2xl text-white font-bold"><1.2s</span><br />LCP möglich</div>
+            </div>
+          </div>
+          <div class="lg:col-span-5 reveal">
+            <div id="tilt-card" class="rounded-3xl border border-white/10 bg-white/[0.03] p-4 shadow-2xl">
+              <div class="rounded-2xl bg-gradient-to-br from-white/10 to-transparent p-6 border border-white/10">
+                <p class="text-xs uppercase tracking-[0.2em] text-white/60">Live Preview</p>
+                <div class="mt-5 rounded-xl overflow-hidden border border-white/10 bg-panel">
+                  <div class="h-2 bg-gradient-to-r from-cyan via-fuchsia-400 to-amber-300"></div>
+                  <div class="p-6 space-y-4">
+                    <div class="h-4 w-2/3 rounded bg-white/20"></div>
+                    <div class="h-3 w-full rounded bg-white/10"></div>
+                    <div class="h-3 w-5/6 rounded bg-white/10"></div>
+                    <div class="grid grid-cols-3 gap-3 pt-3">
+                      <div class="h-16 rounded-lg bg-white/10"></div>
+                      <div class="h-16 rounded-lg bg-white/10"></div>
+                      <div class="h-16 rounded-lg bg-white/10"></div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="leistungen" class="mx-auto max-w-7xl px-6 pb-20">
+        <div class="grid md:grid-cols-3 gap-5">
+          <article class="card reveal"><h3>Brand-first Design</h3><p>Luxuriöse Visual Language, die dich sofort von der Konkurrenz differenziert.</p></article>
+          <article class="card reveal"><h3>Motion & Interactions</h3><p>Subtile Animationen mit klarer Dramaturgie statt generischer Templates.</p></article>
+          <article class="card reveal"><h3>Performance Engineering</h3><p>Core Web Vitals optimiert für bessere SEO, Ads-Qualität und Conversion-Raten.</p></article>
+        </div>
+      </section>
+
+      <section id="prozess" class="mx-auto max-w-7xl px-6 pb-20">
+        <div class="rounded-3xl border border-white/10 bg-white/[0.03] p-8 md:p-12 reveal">
+          <h2 class="font-display text-3xl md:text-5xl mb-8">Vom Konzept zur Signature-Website.</h2>
+          <div class="grid md:grid-cols-3 gap-6 text-white/75">
+            <div><p class="step">01</p><h4>Positionierung</h4><p>Messaging, Zielgruppe, Conversion-Ziele.</p></div>
+            <div><p class="step">02</p><h4>Art Direction</h4><p>Mood, Typografie, Farbwelt, visuelle DNA.</p></div>
+            <div><p class="step">03</p><h4>Development</h4><p>Pixel-perfect Umsetzung mit modernem Stack.</p></div>
+          </div>
+        </div>
+      </section>
+
+      <section id="preise" class="mx-auto max-w-7xl px-6 pb-20">
+        <div class="grid lg:grid-cols-3 gap-5">
+          <article class="pricing reveal"><h3>Launch</h3><p class="price">ab 2.500€</p><p>1 starke Landingpage für schnellen Markteintritt.</p></article>
+          <article class="pricing featured reveal"><p class="badge">Beliebt</p><h3>Growth</h3><p class="price">ab 4.900€</p><p>Mehrseitige Conversion-Website inkl. Strategie.</p></article>
+          <article class="pricing reveal"><h3>Prestige</h3><p class="price">ab 8.500€</p><p>High-end Branding + Website mit Motion-System.</p></article>
+        </div>
+      </section>
+
+      <section id="kontakt" class="mx-auto max-w-4xl px-6 pb-24 text-center reveal">
+        <h2 class="font-display text-4xl md:text-6xl">Lass uns etwas bauen, das man nicht vergisst.</h2>
+        <p class="mt-4 text-white/70">Antworte kurz auf 3 Fragen und ich sende dir eine konkrete Roadmap für dein Projekt.</p>
+        <a href="mailto:hallo@example.com?subject=Projektanfrage" class="mt-8 inline-flex px-7 py-3 rounded-full bg-white text-ink font-bold hover:scale-[1.02] transition">Jetzt Anfrage senden</a>
+      </section>
+    </main>
+
+    <footer class="border-t border-white/10 py-6 text-center text-sm text-white/50">© <span id="year"></span> Atelier Noir — Crafted in Berlin</footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+    <script src="script.js"></script>
+  </body>
+</html>
